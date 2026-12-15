@@ -1,3 +1,9 @@
+@import url(https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;800;900&display=swap);
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -8,4 +14,56 @@
   max-width: 1236px;
   padding: 10px;
 }
+.playout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.navbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo-name {
+  font-weight: 700;
+  font-style: bold;
+  font-size: 20px;
+  line-height: 28px;
+  color: linear;
+  color: #4346ef;
+}
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  color: #0f1729;
+}
+.navbar-link {
+  color: #0f1729;
+}
+
+.navbar-link:hover {
+  color: #4346ef;
+}
+
+.navbar-btn {
+  padding: 10px 16px;
+  background-color: #4346ef;
+  color: aliceblue;
+  border: 1px solid black;
+  border-radius: 12px;
+}
+
+a{
+  text-decoration: none;
+}
+
 

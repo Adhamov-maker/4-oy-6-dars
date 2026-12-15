@@ -5,7 +5,7 @@ import Footer from "../components/Footer";
 
 function PublicLayout() {
   return (
-    <div>
+    <div className="playout">
       <Navbar />
       <Outlet />
       <Footer />
