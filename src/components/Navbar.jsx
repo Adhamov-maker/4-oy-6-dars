@@ -5,7 +5,7 @@ function Navbar() {
   return (
     <div className="navbar container">
       <div className="logo">
-        <img src="./logo.png" alt="logo" />
+        <img src="/logo.png" alt="logo" />
         <h3 className="logo-name">Blogify</h3>
       </div>
       <div className="navbar-menu">
