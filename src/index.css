@@ -62,8 +62,69 @@ body {
   border-radius: 12px;
 }
 
-a{
+a {
   text-decoration: none;
 }
 
+.logo-footer-name {
+  width: 24px;
+  height: 24px;
+}
 
+.logo-p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #6b7280;
+  width: 384px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  width: 592px;
+}
+.logo {
+  margin-bottom: 16px;
+}
+.logo-name {
+}
+
+.section-links {
+  width: 280px;
+  h1 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+    margin-bottom: 16px;
+  }
+}
+.links {
+  display: flex;
+  flex-direction: column;
+}
+.link {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.link:hover {
+  color: #4346ef;
+}
+.section-connect {
+  width: 280px;
+  h1 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+    margin-bottom: 16px;
+  }
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+}
