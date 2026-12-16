@@ -252,3 +252,70 @@ a {
   justify-content: center;
   margin-bottom: 16px;
 }
+
+.latestposts {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 128px;
+
+  h1 {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 40px;
+    margin-bottom: 8px;
+  }
+  p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    color: #6b7280;
+    margin-bottom: 48px;
+  }
+}
+.latestpost {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 32px;
+}
+
+.post-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.post-image {
+  height: 192px;
+  width: 100%;
+}
+
+.post-detail {
+  padding: 24px;
+  h3 {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+  }
+  p {
+    color: #6b7280;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 16px;
+  }
+  Link {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+.date {
+  margin-bottom: 14px;
+  display: flex;
+  gap: 8px;
+}

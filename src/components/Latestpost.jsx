@@ -1,0 +1,48 @@
+import React, { useState, useEffect } from "react";
+import { toast } from "react-toastify";
+import Latestpostcard from "./Latestpostcard";
+
+function Latestpost() {
+  const [posts, setPosts] = useState([]);
+
+  useEffect(() => {
+    const getPosts = async () => {
+      try {
+        const res = await fetch("https://blogify-oquvchi.vercel.app/api/posts");
+        if (!res.ok) {
+          throw new Error("Apida muammo bor");
+        }
+        const data = await res.json();
+
+        setPosts(data.posts.slice(0, 3));
+        toast.success("Ma'lumotlar muvaffaqiyatli yuklandi");
+      } catch (error) {
+        toast.error(error.message);
+      }
+    };
+
+    getPosts();
+  }, []);
+
+  return (
+    <div className="latestposts container">
+      <h1>Latest Posts</h1>
+      <p>Check out our most recent articles</p>
+      <div className="latestpost">
+        {posts.map((post) => (
+          <div className="post-card" key={post.id}>
+            <Latestpostcard
+              id={post.id}
+              title={post.title}
+              image={post.image}
+              excerpt={post.excerpt}
+              updatedAt={post.updatedAt}
+            />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default Latestpost;

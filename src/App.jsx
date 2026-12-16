@@ -27,7 +27,7 @@ const routes = createBrowserRouter([
         element: <Posts />,
       },
       {
-        path: "/postdetall",
+        path: "/posts/:id",
         element: <PostDetall />,
       },
     ],
