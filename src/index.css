@@ -12,6 +12,8 @@ body {
 
 .container {
   max-width: 1236px;
+  width: 100%;
+  margin: 0 auto;
   padding: 10px;
 }
 .playout {
@@ -127,4 +129,59 @@ a {
 .footer {
   display: flex;
   justify-content: space-between;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+
+  img {
+    border-radius: 16px;
+  }
+}
+
+.hero1 {
+  width: 100%;
+  background: linear-gradient(#f1f1fe, #f7f1fd);
+}
+
+.hero-about {
+  h1 {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 60px;
+    span {
+      color: #2528e1;
+    }
+    margin-bottom: 24px;
+  }
+}
+
+.btn-comp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 34px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 16px;
+  margin-top: 32px;
+}
+.btn-primary {
+  background: linear-gradient(to right, #4346ef, #9333ea);
+  color: #ffffff;
+}
+
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #0f1729;
+  border: 1px solid #d1d5db;
 }
