@@ -10,8 +10,9 @@ function Hero() {
             Create, Read, <span>Inspire</span>.
           </h1>
           <p>
-            Discover stories written by amazing people. Share your knowledge and
-            inspire others with your unique perspective.
+            Discover stories written by amazing people. Share <br />
+            your knowledge and inspire others with your unique <br />
+            perspective.
           </p>
           <div className="hero-btns">
             <Button
