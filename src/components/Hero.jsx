@@ -20,7 +20,7 @@ function Hero() {
               to="/posts"
               className="btn-primary"
             />
-            <Button text="Get Started" to="/login" className="btn-secondary" />
+            <Button text="Get Started" to="/auth" className="btn-secondary" />
           </div>
         </div>
         <img src="./hero_img.png" alt="hero img" />

@@ -6,7 +6,7 @@ function Footer() {
     <div className="footer container">
       <div className="brand">
         <div className="logo">
-          <img src="./logo.png" alt="logo" />
+          <img src="/logo.png" alt="logo" />
           <h3 className="logo-name">Blogify</h3>
         </div>
         <p className="logo-p">
@@ -30,7 +30,7 @@ function Footer() {
       </div>
       <div className="section-connect">
         <h1>Connect</h1>
-        <img src="./connects.png" alt="connects" />
+        <img src="/connects.png" alt="connects" />
       </div>
       <br />
     </div>

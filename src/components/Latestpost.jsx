@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { toast } from "react-toastify";
 import Latestpostcard from "./Latestpostcard";
+import Button from "./Button";
 
 function Latestpost() {
   const [posts, setPosts] = useState([]);
@@ -26,8 +27,13 @@ function Latestpost() {
 
   return (
     <div className="latestposts container">
-      <h1>Latest Posts</h1>
-      <p>Check out our most recent articles</p>
+      <div className="latestposts-header">
+        <div>
+          <h1>Latest Posts</h1>
+          <p>Check out our most recent articles</p>
+        </div>
+        <Button text="View All →" to="/posts" className="btn-view-all" />
+      </div>
       <div className="latestpost">
         {posts.map((post) => (
           <div className="post-card" key={post.id}>
