@@ -8,7 +8,7 @@ function Home() {
     <div>
       <Hero />
       <Whychoose />
-      <Latestpost />
+      <Latestpost name={"Latest Posts"} />
     </div>
   );
 }

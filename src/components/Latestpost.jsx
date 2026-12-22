@@ -3,7 +3,7 @@ import { toast } from "react-toastify";
 import Latestpostcard from "./Latestpostcard";
 import Button from "./Button";
 
-function Latestpost() {
+function Latestpost({name}) {
   const [posts, setPosts] = useState([]);
 
   useEffect(() => {
@@ -29,7 +29,7 @@ function Latestpost() {
     <div className="latestposts container">
       <div className="latestposts-header">
         <div>
-          <h1>Latest Posts</h1>
+          <h1>{name}</h1>
           <p>Check out our most recent articles</p>
         </div>
         <Button text="View All →" to="/posts" className="btn-view-all" />

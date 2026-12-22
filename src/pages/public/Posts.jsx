@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import Postshero from "../../components/Postshero";
-import Allposts from "../../components/allposts";
+import Allposts from "../../components/Allposts";
 
 function Posts() {
   const [searchQuery, setSearchQuery] = useState("");

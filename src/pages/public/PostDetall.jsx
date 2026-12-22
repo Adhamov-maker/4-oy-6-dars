@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import Latestpostcard from "../../components/Latestpostcard";
+import Latestpost from "../../components/Latestpost";
 
 function PostDetall() {
   let [post, setPost] = useState({});
@@ -65,6 +67,8 @@ function PostDetall() {
           })}
         </div>
       </div>
+      <br />
+      <Latestpost name={"Related Posts"} />
     </div>
   );
 }
