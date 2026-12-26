@@ -4,27 +4,39 @@ import Latestpostcard from "./Latestpostcard";
 
 function Allposts({ searchQuery = "" }) {
   const [posts, setPosts] = useState([]);
+  const [categories, setCategories] = useState(["All"]);
   const [selectedCategory, setSelectedCategory] = useState("All");
 
-  const categories = ["All", "Technology", "Productivity", "Design"];
-
   useEffect(() => {
-    const getPosts = async () => {
+    const getPostsAndCategories = async () => {
       try {
-        const res = await fetch("https://blogify-oquvchi.vercel.app/api/posts");
-        if (!res.ok) {
+        const [postsRes, catsRes] = await Promise.all([
+          fetch("https://blogify-oquvchi.vercel.app/api/posts?limit=100"),
+          fetch("https://blogify-oquvchi.vercel.app/api/categories"),
+        ]);
+
+        if (!postsRes.ok) {
           throw new Error("Apida muammo bor");
         }
-        const data = await res.json();
+        const postsData = await postsRes.json();
+        setPosts(postsData.posts || []);
 
-        setPosts(data.posts);
-        toast.success("Ma'lumotlar muvaffaqiyatli yuklandi");
+        if (catsRes.ok) {
+          const catsData = await catsRes.json();
+          const list = Array.isArray(catsData)
+            ? catsData
+            : catsData.categories || [];
+          const names = list.map((c) => (typeof c === "string" ? c : c.name));
+          if (names.length > 0) {
+            setCategories(["All", ...names]);
+          }
+        }
       } catch (error) {
         toast.error(error.message);
       }
     };
 
-    getPosts();
+    getPostsAndCategories();
   }, []);
 
   const query = searchQuery.trim().toLowerCase();

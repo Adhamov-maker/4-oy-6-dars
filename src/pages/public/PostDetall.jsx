@@ -42,7 +42,15 @@ function PostDetall() {
           </div>
           <div className="author-item">
             <img src="/calendar.png" alt="calendar" />
-            <span>{post.updatedAt}</span>
+            <span>
+              {post.updatedAt
+                ? new Date(post.updatedAt).toLocaleDateString("en-US", {
+                    month: "short",
+                    day: "numeric",
+                    year: "numeric",
+                  })
+                : ""}
+            </span>
           </div>
         </div>
         {post.image && (

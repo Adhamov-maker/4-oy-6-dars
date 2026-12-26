@@ -23,7 +23,7 @@ function Hero() {
             <Button text="Get Started" to="/auth" className="btn-secondary" />
           </div>
         </div>
-        <img src="./hero_img.png" alt="hero img" />
+        <img src="/hero_img.png" alt="hero img" />
       </div>
     </div>
   );

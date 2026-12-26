@@ -43,6 +43,7 @@ function Latestpost({name}) {
               image={post.image}
               excerpt={post.excerpt}
               updatedAt={post.updatedAt}
+              category={post.category}
             />
           </div>
         ))}

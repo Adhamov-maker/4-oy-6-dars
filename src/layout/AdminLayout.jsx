@@ -1,12 +1,22 @@
-import React from 'react'
-import Login from '../pages/auth/Login'
+import React from "react";
+import { Navigate, Outlet } from "react-router-dom";
+import SideBar from "../components/SideBar";
 
 function AdminLayout() {
+  const token = localStorage.getItem("token");
+
+  if (!token) {
+    return <Navigate to="/auth" replace />;
+  }
+
   return (
-    <div>
-      <Login/>
+    <div className="admin-layout">
+      <SideBar />
+      <main className="admin-main">
+        <Outlet />
+      </main>
     </div>
-  )
+  );
 }
 
-export default AdminLayout
+export default AdminLayout;

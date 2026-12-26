@@ -44,6 +44,10 @@ const routes = createBrowserRouter([
         path: "createpost",
         element: <CreatePost />,
       },
+      {
+        path: "edit/:id",
+        element: <CreatePost />,
+      },
     ],
   },
   {
